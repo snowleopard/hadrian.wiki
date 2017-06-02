@@ -1,6 +1,3 @@
-Debugging
-===
-
 ## General tips on debugging Haskell
 
 https://wiki.haskell.org/Debugging
