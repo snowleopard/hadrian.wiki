@@ -10,7 +10,7 @@ https://wiki.haskell.org/Debugging
 
 ### Common pitfalls
 
-- Path: absolute? relative?
+- Path: absolute? relative? platform-dependent?
 - Missing environment variables?
 
 ### How to read exception message
