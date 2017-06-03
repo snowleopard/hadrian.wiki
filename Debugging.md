@@ -8,6 +8,10 @@ https://wiki.haskell.org/Debugging
 
 ## Debugging Hadrian
 
+### Flags
+
+- `verbose` mode: https://github.com/snowleopard/hadrian/blob/master/doc/user-settings.md#verbose-command-lines
+
 ### Common pitfalls
 
 - Path: absolute? relative? platform-dependent?
