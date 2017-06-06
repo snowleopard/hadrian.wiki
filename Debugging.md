@@ -63,7 +63,7 @@ The error dumped after the `Command` line can help you identify the potential bu
 
 ### Run some snippets
 
-Sometimes it is useful to run a few lines of code for debugging purpose, for example, print our the dependencies of `cabal`. The fastest way to do this is to modify the `Main.hs`, comment out the heavy-lifting rules, add insert the code you'd like to run.
+Sometimes it is useful to run a few lines of code for debugging purpose, for example, print out the dependencies of `cabal`. The fastest way to do this is to modify the `Main.hs`, comment out the heavy-lifting rules, add insert the code you'd like to run.
 
 ```haskell
         Rules.Clean.cleanRules
