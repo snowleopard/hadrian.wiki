@@ -60,3 +60,18 @@ First, the list of `OracleQ`s is similar to a call trace. Each `OracleQ` line sp
 The last level's target in the above example is `_build/stage0/utils/genprimopcode/package-data.mk`. Build system tries to build it with the command as shown in `Command` line (this is very useful -- since you can copy & paste and tweak with it directly when trying find the right rule).
 
 The error dumped after the `Command` line can help you identify the potential bug quickly.
+
+### Run some snippets
+
+Sometimes it is useful to run a few lines of code for debugging purpose, for example, print our the dependencies of `cabal`. The fastest way to do this is to modify the `Main.hs`, comment out the heavy-lifting rules, add insert the code you'd like to run.
+
+```haskell
+        Rules.Clean.cleanRules
+        Rules.Oracles.oracleRules
+        -- Rules.SourceDist.sourceDistRules
+        -- Rules.Selftest.selftestRules
+        -- Rules.Test.testRules
+        -- Rules.buildRules
+        -- Rules.topLevelTargets
+        rulesToTest
+```
