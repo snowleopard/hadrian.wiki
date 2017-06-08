@@ -12,6 +12,8 @@ https://wiki.haskell.org/Debugging
 
 - `verbose` mode: https://github.com/snowleopard/hadrian/blob/master/doc/user-settings.md#verbose-command-lines
 
+NOTE: How to prevent `UserSetting.hs` from being source-controlled? `git update-index --assume-unchanged src/UserSettings.hs`
+
 ### Common pitfalls
 
 - Path: absolute? relative? platform-dependent?
