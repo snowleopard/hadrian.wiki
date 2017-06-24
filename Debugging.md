@@ -18,6 +18,7 @@ NOTE: How to prevent `UserSetting.hs` from being source-controlled? `git update-
 
 - Path: absolute? relative? platform-dependent?
 - Missing environment variables?
+- The upstream GHC/Cabal/... has updated
 
 ### How to read exception message
 
