@@ -16,6 +16,7 @@ NOTE: How to prevent `UserSetting.hs` from being source-controlled? `git update-
 
 ### Common pitfalls
 
+- Out-of-date `UserSetting.hs`? (may cause compilation errors while building hadrian itself)
 - Path: absolute? relative? platform-dependent?
 - Missing environment variables?
 - The upstream GHC/Cabal/... has updated
