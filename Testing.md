@@ -1,4 +1,4 @@
-Testing of our build system include:
+Testings of our build system include:
 
 - Test the Hadrian itself (Selftest)
 - Test if the build works as expected (CI + nightly build)
