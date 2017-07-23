@@ -8,6 +8,11 @@ https://wiki.haskell.org/Debugging
 
 ## Debugging Hadrian
 
+### General thoughts
+
+1. If a build command with some flags doesn't work, will that work on the Make-based old system? (Note that the directory structure is different, so we need to do some conversion)
+2. If you delete something, but run top-level target again doesn't produce that, then it must be that this things is not correctly registered as tracked output
+
 ### Flags
 
 - `verbose` mode: https://github.com/snowleopard/hadrian/blob/master/doc/user-settings.md#verbose-command-lines
