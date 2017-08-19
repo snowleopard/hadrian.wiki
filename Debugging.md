@@ -2,6 +2,10 @@
 
 https://wiki.haskell.org/Debugging
 
+## General tips on debugging shake
+
+http://shakebuild.com/debugging
+
 ## Make-based old system
 
 1. `make show! VALUE=$(NAME)$` to check the value of variable `NAME`
