@@ -101,3 +101,5 @@ cabal install --enable-profiling
 # for an example source file
 cabal exec -- ghc -prof -fprof-auto examples/Main.hs
 ```
+
+and a work-in-progress [traced fork of shake](https://github.com/monad-systems/shake/tree/traced)
