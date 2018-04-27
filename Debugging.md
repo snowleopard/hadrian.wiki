@@ -86,3 +86,18 @@ Sometimes it is useful to run a few lines of code for debugging purpose, for exa
         -- Rules.topLevelTargets
         rulesToTest
 ```
+
+## How to enable stack trace
+
+first, build shake with profile support:
+
+```
+# inside shake source directory
+# cabal sandbox init # you may want this
+cabal install --enable-profiling
+```
+
+```
+# for an example source file
+cabal exec -- ghc -prof -fprof-auto examples/Main.hs
+```
